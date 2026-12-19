@@ -1,0 +1,24 @@
+{
+  "id": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares",
+  "revision": 3,
+  "problem_ids": [
+    "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares",
+    "grytczuk-pawlik-pleszczynski-shuffle-permutation-cover"
+  ],
+  "topic": "Dihedral shuffle squares and permutation covers (Conjectures 2 and 3)",
+  "title": "Extending SCOPE Science's counterexample to Conjecture 2 and refuting Conjecture 3 of Grytczuk, Pawlik and Pleszczyński on shuffle squares",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend SCOPE Science's counterexample 00011022 (12 October 2026, Shortest counterexamples, Proof) to Conjecture 2 of Grytczuk, Pawlik and Pleszczyński (arXiv:2308.13882v2, §2.3, p. 7), which says that every even ternary word is a dihedral shuffle square. Earlier families of Parslow, aarushvan and jeanmoder lengthen the initial run of zeros to reach every even length from eight onward. The same cyclic adjacency obstruction applied to a growing final run of twos gives the new family 000110 2^{2m} for m≥1. jeanmoder found that the shortest ternary abelian-square counterexample has length ten. We give ternary abelian-square counterexamples at every even length from ten onward. Conjecture 3 of the same paper, first refuted with eight letters, fails for every alphabet of size at least five by a counting bound.",
+  "summary": "SCOPE Science found the shortest dihedral counterexample and jeanmoder the shortest abelian one. Extending the runs of twos gives two infinite families. The counting proof excludes linear permutation covers for every alphabet of at least five letters.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S1/Words/DihedralTernaryCounterexample.lean#L55"
+}

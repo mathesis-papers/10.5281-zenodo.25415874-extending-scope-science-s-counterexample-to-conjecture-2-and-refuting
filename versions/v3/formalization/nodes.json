@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S1/Words/DihedralTernaryCounterexample.lean#L55"
+      },
+      "lineage": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares",
+      "scope": "in_scope",
+      "statement": "For each integer $m\\geq1$, the even ternary word $000110\\,2^{2m}$ is not\na dihedral shuffle square, where $2^{2m}$ denotes $2m$ copies of the letter\n$2$. Length eight is the shortest possible counterexample to Conjecture~2.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Extending SCOPE Science's counterexample to Conjecture 2 and refuting Conjecture 3 of Grytczuk, Pawlik and Pleszczyński on shuffle squares",
+      "toolchain": null,
+      "version": 3,
+      "work": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:3:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S1/Words/DihedralTernaryCounterexample.lean#L55"
+      },
+      "lineage": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares",
+      "scope": "in_scope",
+      "statement": "For each integer $m\\geq1$, the ternary abelian square\n$0011\\,2^m\\,01\\,2^m\\,10$ is not a dihedral shuffle square.\nLength ten is the minimum length of a ternary abelian square with this property.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Extending SCOPE Science's counterexample to Conjecture 2 and refuting Conjecture 3 of Grytczuk, Pawlik and Pleszczyński on shuffle squares",
+      "toolchain": null,
+      "version": 3,
+      "work": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S1/Words/DihedralTernaryCounterexample.lean#L55"
+      },
+      "lineage": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares",
+      "scope": "in_scope",
+      "statement": "No rotation or reflection of a word in either preceding theorem admits\na split into two identical subwords.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Extending SCOPE Science's counterexample to Conjecture 2 and refuting Conjecture 3 of Grytczuk, Pawlik and Pleszczyński on shuffle squares",
+      "toolchain": null,
+      "version": 3,
+      "work": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:3:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S1/Words/DihedralTernaryCounterexample.lean#L55"
+      },
+      "lineage": "collected:grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares",
+      "scope": "in_scope",
+      "statement": "Let $k,n\\geq1$ be integers. Every set of permutations of $n$ positions that\ncovers all even $k$-ary words of length $2n$ has size at least\n\\[\n  \\frac{k^n}{2^{k-1}\\binom{2n}{n}}\n  \\;\\geq\\; \\frac{(k/4)^n}{2^{k-1}} .\n\\]\nIn particular, Conjecture~3 fails for every $k\\geq5$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Extending SCOPE Science's counterexample to Conjecture 2 and refuting Conjecture 3 of Grytczuk, Pawlik and Pleszczyński on shuffle squares",
+      "toolchain": null,
+      "version": 3,
+      "work": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares"
+    }
+  ]
+}
